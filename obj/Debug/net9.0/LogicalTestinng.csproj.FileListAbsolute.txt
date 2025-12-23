@@ -1,0 +1,15 @@
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/bin/Debug/net9.0/LogicalTestinng
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/bin/Debug/net9.0/LogicalTestinng.deps.json
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/bin/Debug/net9.0/LogicalTestinng.runtimeconfig.json
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/bin/Debug/net9.0/LogicalTestinng.dll
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/bin/Debug/net9.0/LogicalTestinng.pdb
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.AssemblyInfoInputs.cache
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.AssemblyInfo.cs
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.csproj.CoreCompileInputs.cache
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.sourcelink.json
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.dll
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/refint/LogicalTestinng.dll
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.pdb
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/LogicalTestinng.genruntimeconfig.cache
+/Users/kotipallisrikesh/RiderProjects/BridgeLabz-Training-AMTPL/LogicalTestinng/LogicalTestinng/obj/Debug/net9.0/ref/LogicalTestinng.dll
