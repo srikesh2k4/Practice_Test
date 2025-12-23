@@ -83,7 +83,7 @@ public class Library
                     }
                     else
                     {
-                    Console.WriteLine("Do you want to borrow book ?(yes or no)");
+                    Console.WriteLine("Do you want to borrow book ?(yes or no) ");
                     string? borrowOrNot = Console.ReadLine();
                     if (borrowOrNot.Equals("yes"))
                     {
